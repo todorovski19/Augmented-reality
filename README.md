@@ -1,39 +1,39 @@
-Augmented Reality with OpenCV (ORB Feature Detection)
-Овој проект претставува Augmented Reality (AR) апликација развиена со Python и OpenCV.
-Апликацијата користи feature detection и homography за да препознае таргет слика во реално време преку веб камера и да проектира видео врз детектираната површина.
+# Augmented Reality со OpenCV
 
-Како функционира
-Се користи ORB (Oriented FAST and Rotated BRIEF) алгоритам за детекција на keypoints.
-Се врши feature matching помеѓу таргет сликата и webcam фрејмот користејќи BFMatcher.
-Се применува Lowe’s ratio test за филтрирање на добри поклопувања.
-Доколку има доволен број на matches:
-Се пресметува Homography matrix (RANSAC).
-Се врши Perspective Transform.
-Се проектира видео врз детектираната површина.
-Се користи masking техника за правилно overlay-ирање на видеото.
+Проект за реално време Augmented Reality (AR) користејќи Python и OpenCV.
+Апликацијата детектира таргет слика преку веб камера и проектира видео врз детектираната површина користејќи feature matching и homography.
+_________________________________________________________________
+### 📸 Како функционира
 
-Технологии
+Детекција на keypoints со ORB (Oriented FAST and Rotated BRIEF)
+Споредување на features со Brute Force Matcher
+Филтрирање на добри поклопувања со Lowe’s Ratio Test
+Пресметка на Homography (RANSAC) за perspective transform
+Проектирање на видео врз детектираната слика
+Користење на маски за реалистично AR прикажување
+_________________________________________________________________
+### 🛠 Технологии
+
 Python
 OpenCV
 NumPy
 ORB Feature Detection
-Brute Force Matcher
-Homography & Perspective Transformation
-Real-time Video Processing
+BFMatcher
+Homography & Perspective Transform
+Обработка на видео во реално време
+_________________________________________________________________
+### ▶️ Инсталација и стартување
 
-Потребни фајлови
-target.jpeg → сликата што ќе се детектира
-video.mov → видеото што ќе се проектира
-Webcam
-
-Како да го стартуваш
+1️⃣ Инсталирај dependencies
 pip install opencv-python numpy
+2️⃣ Стартувај ја апликацијата
 python main.py
-Притисни Q за излез од апликацијата.
+Притисни Q за да излезеш.
+_________________________________________________________________
+### 🎓 Што демонстрира проектот
 
-Што демонстрира проектот
-Computer Vision концепти
-Feature Detection & Matching
-Real-time image processing
-Геометриска трансформација (Homography)
-Augmented Reality основи
+Основи на Computer Vision
+Feature detection & matching
+Perspective transformation
+Реално време AR имплементација
+Маскирање и прикажување на слики
